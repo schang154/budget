@@ -1,5 +1,5 @@
 // 每次更新 index.html 後，把版本號 +1，手機才會拿到新版
-const CACHE = 'family-budget-v1';
+const CACHE = 'family-budget-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
